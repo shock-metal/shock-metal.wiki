@@ -2,7 +2,7 @@
 
 ## What is this mod about?
 
-This mod add a new material called Shock Metal. This rare substance is a metal infused with an unknown substance giving it energy absorption properties, allowing it to take impact better than diamond!
+This mod add a new material called Shock Metal. This rare substance is a metal infused with an unknown substance giving it energy absorption properties, allowing it to take impact better than netherite!
 
 ![Screen1](https://github.com/shock-metal/shock-metal/blob/master/src/main/resources/shot1.png)
 
@@ -12,10 +12,13 @@ This mod add a new material called Shock Metal. This rare substance is a metal i
 
 At the moment:
 * Shock Metal ingot, dust and block
-* Shockmetal Ore - found in nether with 5% chnace of spawning
-* Tools and Armour for Shock Metal (Pickaxe has mining level 5 meaning 2 more than diamond)
+* Shockmetal Ore - found in nether, similar to netherite in terms of spawning
+* Tools and Armour for Shock Metal (Pickaxe has mining level 4 meaning 1 more than diamond)
+* Shock Grenade - Powerful grenade that can set undead on fire, emits electric energy so be careful what you use it on...
 
 ### Mod Integration
-* Tinkers' Construct - can smelt ore to get 2 ingot, Tool integration supported.
-* Thermal Expansion - can smelt ore to get ingot, will be adding dusts and possibly machines based on this in the future.
+* Tinkers' Construct - can smelt ore to get 2 ingot, Tool integration supported. (1.12.2 Only)
+* Thermal Expansion - can smelt dust to get ingot, crush netherite and possibly machines based on this in the future.
+* Tetra (WIP) - can use this as a Tetra material
+* Patchouli (WIP) - For in-game documentation
 
