@@ -6,5 +6,5 @@
 This ore is the primary source of shock metal in the game.
 
 * Location: Nether
-* Tool required: Diamond ( or diamond leveled)
-* Spawn chance: 5% per chunk between Y levels 45 - 80
+* Tool required: Diamond ( or diamond levelled)
+* Spawn chance: Similar to Ancient debris
