@@ -1,14 +1,10 @@
-# Welcome to the Shock Metal Mod wiki!
-
-# Partially outdated, will update soon...
+# Welcome to the ShockMetal wiki!
 
 ## What is this mod about?
 
 This mod add a new material called Shock Metal. This rare substance is a metal infused with an unknown substance giving it energy absorption properties, allowing it to take impact better than netherite!
 
-![Screen1](https://github.com/shock-metal/shock-metal/blob/master/src/main/resources/shot1.png)
-
-![Screen2](https://github.com/shock-metal/shock-metal/blob/master/src/main/resources/shot2.png)
+It also includes a few cool gadgets!
 
 ## What's Included? 
 
