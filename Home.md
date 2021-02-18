@@ -17,10 +17,12 @@ At the moment:
 * Shockmetal Ore - found in nether, similar to netherite in terms of spawning
 * Tools and Armour for Shock Metal (Pickaxe has mining level 4 meaning 1 more than diamond)
 * Shock Grenade - Powerful grenade that can set undead on fire, emits electric energy so be careful what you use it on...
+* Vacuum Minecart - Will collect nearby items
 
 ### Mod Integration
 * Tinkers' Construct - can smelt ore to get 2 ingot, Tool integration supported. (1.12.2 Only)
 * Thermal Expansion - can smelt dust to get ingot, crush netherite and possibly machines based on this in the future.
-* Tetra (WIP) - can use this as a Tetra material
-* Patchouli (WIP) - For in-game documentation
+* Tetra - can use this as a Tetra material
+* Patchouli - For in-game documentation
+* Mekanism- Basic recipe compatability
 
